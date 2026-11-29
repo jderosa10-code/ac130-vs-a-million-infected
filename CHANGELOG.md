@@ -2,6 +2,13 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is also in `VERSION` and on the `GameVersion` attribute of `ReplicatedStorage.Convoy` in the place.
 
+## 0.19.44 — New sound effects (picked by Jacob in the lobby SFX showcase)
+- New clips in `ReplicatedStorage.Convoy.SoundsUI` (vol 0.6): **Upgrade** 80736831159506, **RankUp** 3120909354, **Gems** 8646410774, **Radio** 8152502771, **Unlock** 133977339172345, **WaveClear** 124020670395643.
+- Where they play: gun upgrade (in-run tier buy + armory upgrade, GunshipUI), WAVE CLEARED banner (GunshipUI), radio box popping up (GunshipUI, was a Click), gems on the results screen when the run paid gems (GunshipUI fillDebrief), PROMOTED toast + big promoted popup (RanksUI) and season TIER UP! on the results strip (SeasonUI), buying an aircraft (AircraftUI, both buy buttons). Everything else unchanged.
+- **SFX showcase (lobby, Studio only):** `Workspace._SfxShowcase` on a platform above the hangar (prompt on LobbySpawn "Go to SFX showcase"). 15 rows of candidate sounds with ProximityPrompt buttons. Its own Script deletes it and the spawn prompt on live servers. Not in the other places.
+- Results-screen SEASON XP strip: checked after pigeon's 0.19.43 move; on PC it no longer overlaps the cards or the 2X GEMS offer.
+- Snippet `tools/snippets/release_0_19_44.luau`. All 4 places match (fingerprint incl. SoundsUI ids: 5123bbbbf82dfeaf, n=154), GameVersion 0.19.44, saved. Needs a publish.
+
 ## 0.19.43 — Buy alert line, boss intro without the cabin, Kills on Tab, TIME PLAYED board, dev live count, debrief XP strip
 - **Buy alert:** a small line under the wave / NEXT BOSS bar when anyone in the crew uses cash REPAIR or NUKE ALL ("PIGEON REPAIRED THE BUNKER", "YOU USED NUKE ALL"), 3.5 s. On phones it also covers the Robux FORTIFY / INSTANT NUKE (PC keeps BattleOffers' big toast for those). Real label `GunshipUI_Template.HUD.Top.BuyAlert`, new LocalScript BuyAlert, Mission sets Convoy `BuyAlert` = "name|Repair|t".
 - **Boss intro (Jacob):** no cut to the gunner in the cabin any more; it opens on the long shot of the boss. (Nuke and A-10 cutscenes unchanged.)
