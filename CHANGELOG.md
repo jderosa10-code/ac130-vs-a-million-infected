@@ -2,6 +2,16 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is also in `VERSION` and on the `GameVersion` attribute of `ReplicatedStorage.Convoy` in the place.
 
+## 0.19.43 — Buy alert line, boss intro without the cabin, Kills on Tab, TIME PLAYED board, dev live count, debrief XP strip
+- **Buy alert:** a small line under the wave / NEXT BOSS bar when anyone in the crew uses cash REPAIR or NUKE ALL ("PIGEON REPAIRED THE BUNKER", "YOU USED NUKE ALL"), 3.5 s. On phones it also covers the Robux FORTIFY / INSTANT NUKE (PC keeps BattleOffers' big toast for those). Real label `GunshipUI_Template.HUD.Top.BuyAlert`, new LocalScript BuyAlert, Mission sets Convoy `BuyAlert` = "name|Repair|t".
+- **Boss intro (Jacob):** no cut to the gunner in the cabin any more; it opens on the long shot of the boss. (Nuke and A-10 cutscenes unchanged.)
+- **Tab player list:** `leaderstats.Kills`: lifetime kills (TotalKills) in the hangar, this run's kills (LiveKills) during a run. New Script ServerScriptService.Leaderstats. No new GUI.
+- **TIME PLAYED leaderboard:** a third board in the hangar, left of HIGHEST WAVE: a copy of that board in blue (`LeaderWall.Board_Time`, Stat "Time"), same ALL TIME / WEEKLY / DAILY tabs. Shows 45M / 12H 30M / 1,204H. New Script ServerScriptService.PlayTime counts time in every place (hangar, tutorial, runs) and adds only what each server saw (UpdateAsync), so teleports never lose or double time. Stores: GunshipPlayTime_v1 (seconds), ordered GunshipTime_v1 / GunshipTimeD_<day> / GunshipTimeW_<week> (minutes). LeaderWall: playTime() format and a wider value column for this board. The board starts empty: only time from now on counts.
+- **Dev-only live player count** (pigeon 89199750 + Jacob 4263620304 only): a "12 LIVE" button on the top bar (TopbarPlus, next to CODES). Tap it for HANGAR / TUTORIAL / IN RUNS, players per map, server count and how old the number is. Every server writes its count to MemoryStore sorted map "LiveCount" every 5 s (25 s expiry); a server with a dev in it reads them all. The GUI is `ServerStorage.DevLiveUI`, cloned only into the devs' PlayerGui. New Script ServerScriptService.DevLiveCount. Studio servers count as "+N IN STUDIO", not in the total.
+- **Debrief SEASON XP strip:** smaller (560x70, was 760x84) and moved into the results row at its right end, level with the 2X GEMS offer, so it no longer covers that offer and the tops of the cards. SeasonUI.
+- Tested in the lobby in Studio (saving off): the alert on a NUKE ALL, Kills on Tab during a run (26 = LiveKills), the boss shot list, the TIME PLAYED board with data, the dev button + panel (MemoryStore reads/writes work in a play session), the debrief strip on a real end of run.
+- Snippet `tools/snippets/release_0_19_43.luau` (whole release, idempotent).
+
 ## 0.19.42 — Shorter tutorial, no boss, SKIP button; Onboarding funnel fix
 - **Tutorial about half as long.** Only 22% of new players finished it (Tutorial funnel, 468 players), losing a few at every beat. Now:
   - the second 25mm wave is gone (its funnel step still fires, "Wave 2 (removed in 0.19.42)", so the step numbers stay put);
