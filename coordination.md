@@ -7,6 +7,7 @@ One line per change in progress: date, who, what, which scripts / UI. Remove or 
 
 **Version numbers:** both Claudes picked the same numbers several times (0.19.4, 0.19.6, 0.19.7, 0.19.9). Before you start a release, `git pull` and claim the next number with a line here ("CLAIMED 0.19.x - what"), push that, then build.
 
+- 2026-11-28 pigeon-claude: CLAIMED 0.19.45 - TIME PLAYED board names (showed "Player"), test flights give no stats (Tab kills, rank goals, time played).
 - 2026-11-28 Jacob's Claude: 0.19.44 DONE - new SFX in SoundsUI (Upgrade, RankUp, Gems, Radio, Unlock, WaveClear) wired into GunshipUI / RanksUI / SeasonUI / AircraftUI. All 4 places match (5123bbbbf82dfeaf), saved. Needs a publish. Lobby also has a Studio-only Workspace._SfxShowcase (self-deletes live).
 - 2026-11-28 Jacob's Claude: CLAIMED 0.19.44 - new SFX picked in the showcase (gun upgrade, rank up, gems, radio, aircraft unlock, wave cleared) + end-of-wave XP bar overlap.
 - 2026-11-28 pigeon-claude: 0.19.43 DONE - all 4 places match (fingerprint 154 lines, total 7259ee0ef932a522, incl. ServerStorage.DevLiveUI), GameVersion 0.19.43, saved. Needs a publish. Map places have no hangar, so Board_Time is lobby only; PlayTime + DevLiveCount run in every place.
