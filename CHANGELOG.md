@@ -10,7 +10,7 @@ Versions follow MAJOR.MINOR.PATCH. The current version is also in `VERSION` and 
 - **Dev-only live player count** (pigeon 89199750 + Jacob 4263620304 only): a "12 LIVE" button on the top bar (TopbarPlus, next to CODES). Tap it for HANGAR / TUTORIAL / IN RUNS, players per map, server count and how old the number is. Every server writes its count to MemoryStore sorted map "LiveCount" every 5 s (25 s expiry); a server with a dev in it reads them all. The GUI is `ServerStorage.DevLiveUI`, cloned only into the devs' PlayerGui. New Script ServerScriptService.DevLiveCount. Studio servers count as "+N IN STUDIO", not in the total.
 - **Debrief SEASON XP strip:** smaller (560x70, was 760x84) and moved into the results row at its right end, level with the 2X GEMS offer, so it no longer covers that offer and the tops of the cards. SeasonUI.
 - Tested in the lobby in Studio (saving off): the alert on a NUKE ALL, Kills on Tab during a run (26 = LiveKills), the boss shot list, the TIME PLAYED board with data, the dev button + panel (MemoryStore reads/writes work in a play session), the debrief strip on a real end of run.
-- Snippet `tools/snippets/release_0_19_43.luau` (whole release, idempotent).
+- Snippet `tools/snippets/release_0_19_43.luau` (whole release, idempotent). All 4 places match (fingerprint total 7259ee0ef932a522), GameVersion 0.19.43, saved. Needs a publish.
 
 ## 0.19.42 — Shorter tutorial, no boss, SKIP button; Onboarding funnel fix
 - **Tutorial about half as long.** Only 22% of new players finished it (Tutorial funnel, 468 players), losing a few at every beat. Now:
