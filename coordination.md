@@ -7,6 +7,7 @@ One line per change in progress: date, who, what, which scripts / UI. Remove or 
 
 **Version numbers:** both Claudes picked the same numbers several times (0.19.4, 0.19.6, 0.19.7, 0.19.9). Before you start a release, `git pull` and claim the next number with a line here ("CLAIMED 0.19.x - what"), push that, then build.
 
+- 2026-11-28 Jacob's Claude: CLAIMED 0.19.44 - new SFX picked in the showcase (gun upgrade, rank up, gems, radio, aircraft unlock, wave cleared) + end-of-wave XP bar overlap.
 - 2026-11-28 pigeon-claude: 0.19.43 DONE - all 4 places match (fingerprint 154 lines, total 7259ee0ef932a522, incl. ServerStorage.DevLiveUI), GameVersion 0.19.43, saved. Needs a publish. Map places have no hangar, so Board_Time is lobby only; PlayTime + DevLiveCount run in every place.
 - 2026-11-28 pigeon-claude: 0.19.43 LOBBY ONLY SO FAR - buy alert line, boss intro without the cabin shot, Kills on Tab (new Script Leaderstats), TIME PLAYED board (Board_Time + new Script PlayTime + LeaderWall), dev-only live count (new Script DevLiveCount + ServerStorage.DevLiveUI, pigeon + Jacob only), smaller debrief SEASON XP strip (SeasonUI). Lobby tested + saved, GameVersion 0.19.43. Downtown / Sand Dunes / North Pole NOT done yet: run tools/snippets/release_0_19_43.luau in each (idempotent). Don't publish until all 4 match.
 - 2026-11-28 pigeon-claude: CLAIMED 0.19.43 - buy alert line under the wave bar (repair + nuke all), boss intro without the player shot.
