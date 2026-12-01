@@ -2,6 +2,11 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is also in `VERSION` and on the `GameVersion` attribute of `ReplicatedStorage.Convoy` in the place.
 
+## 0.19.49 — Presents actually drop (North Pole only)
+- Bug: no presents ever dropped. PresentDrops' map check used `Places.NorthPole`, which doesn't exist (the id is `Places.MAPS.NorthPole`), so it was always false. Fixed; still North Pole only (Studio test override PresentsAnyMap unchanged).
+- Tested in a North Pole run in Studio (saving off): PresentsHere on, presents spawning round the bunker.
+- All 4 places match (fingerprint 61279d17fd4a5145, n=155), GameVersion 0.19.49, saved. Needs a publish.
+
 ## 0.19.48 — Christmas update is live
 - `Convoy.Presents.LIVE = true`: presents drop in North Pole runs, the NORTH POLE map can be picked (no more COMING SOON), Santa's sleigh is back in the aircraft bay, and the hangar shows the SLEIGH STAND and SANTA'S WORKSHOP booth. Event still ends 31 Dec 2026 (`Presents.ENDS`).
 - Tested in the lobby (saving off): `Presents.active()` true, sleigh in `Aircraft.LIST`, stand + booth in the hangar, North Pole not "soon", no new errors.
