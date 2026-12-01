@@ -2,6 +2,10 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is also in `VERSION` and on the `GameVersion` attribute of `ReplicatedStorage.Convoy` in the place.
 
+## 0.19.47 — "Go to SFX showcase" prompt removed
+- The lobby spawn pad still had the 0.19.44 ProximityPrompt **"Go to SFX showcase"** (`Workspace.DMZ.Hangar.LobbySpawn.SfxShowcasePrompt`). The showcase (`Workspace._SfxShowcase`) and the Script that removed the prompt on live servers were already gone, so live players got a prompt that did nothing. Prompt deleted (pigeon: "annoying").
+- Snippet `tools/snippets/release_0_19_47.luau` (idempotent; removes the prompt / showcase wherever it is, bumps GameVersion). Only the lobby had it; the map places got the version bump. All 4 places GameVersion 0.19.47, saved. Needs a publish (the lobby is the one that matters).
+
 ## 0.19.46 — PLAY / SKIP TUTORIAL choice card
 - **Choice when the tutorial starts** (pigeon: players may be leaving because they don't want the tutorial). A card in the middle of the screen: WELCOME, GUNNER / FIRST MISSION, "Garmin teaches you to fire, upgrade your guns, repair the bunker and drop a nuke. About 3 minutes.", a yellow **PLAY TUTORIAL** (RECOMMENDED - 3 MIN) and a dark **SKIP TUTORIAL** (STRAIGHT TO THE HANGAR), a countdown and a line saying the top-bar SKIP TUTORIAL still works later. One tap each (the top-bar button keeps its tap-twice).
 - The tutorial world holds (no radio, no zombies) until they pick, 25 s at most, then it plays by itself. SKIP is the same as the top-bar SKIP (counts as done, hangar, custom event TutorialSkipped; skips from the card have detail "Started"). PLAY: Action "TutorialPlay".
