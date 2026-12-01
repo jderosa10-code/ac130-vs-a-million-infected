@@ -2,6 +2,11 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is also in `VERSION` and on the `GameVersion` attribute of `ReplicatedStorage.Convoy` in the place.
 
+## 0.19.48 — Christmas update is live
+- `Convoy.Presents.LIVE = true`: presents drop in North Pole runs, the NORTH POLE map can be picked (no more COMING SOON), Santa's sleigh is back in the aircraft bay, and the hangar shows the SLEIGH STAND and SANTA'S WORKSHOP booth. Event still ends 31 Dec 2026 (`Presents.ENDS`).
+- Tested in the lobby (saving off): `Presents.active()` true, sleigh in `Aircraft.LIST`, stand + booth in the hangar, North Pole not "soon", no new errors.
+- All 4 places match (fingerprint 7394202ffd424310, n=155), GameVersion 0.19.48, saved. Needs a publish.
+
 ## 0.19.47 — "Go to SFX showcase" prompt removed
 - The lobby spawn pad still had the 0.19.44 ProximityPrompt **"Go to SFX showcase"** (`Workspace.DMZ.Hangar.LobbySpawn.SfxShowcasePrompt`). The showcase (`Workspace._SfxShowcase`) and the Script that removed the prompt on live servers were already gone, so live players got a prompt that did nothing. Prompt deleted (pigeon: "annoying").
 - Snippet `tools/snippets/release_0_19_47.luau` (idempotent; removes the prompt / showcase wherever it is, bumps GameVersion). Only the lobby had it; the map places got the version bump. All 4 places GameVersion 0.19.47, saved. Needs a publish (the lobby is the one that matters).
