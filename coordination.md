@@ -7,7 +7,7 @@ One line per change in progress: date, who, what, which scripts / UI. Remove or 
 
 **Version numbers:** both Claudes picked the same numbers several times (0.19.4, 0.19.6, 0.19.7, 0.19.9). Before you start a release, `git pull` and claim the next number with a line here ("CLAIMED 0.19.x - what"), push that, then build.
 
-- 2026-11-30 pigeon-claude: CLAIMED 0.19.46 - PLAY / SKIP TUTORIAL choice card when the tutorial starts (new ScreenGui TutorialChoiceUI + LocalScript TutorialChoice, Mission waits for the pick).
+- 2026-11-30 pigeon-claude: 0.19.46 DONE - PLAY / SKIP TUTORIAL choice card when the tutorial starts (new ScreenGui TutorialChoiceUI + LocalScript TutorialChoice; Mission holds up to 25 s on Convoy TutChoice, Action "TutorialPlay"). All 4 places match (Mission 3f17f2ad, TutorialChoice 57573b30, GUI c5e3571f), GameVersion 0.19.46, saved. Needs a publish.
 - 2026-11-28 pigeon-claude: 0.19.45 DONE - TIME PLAYED names (name lookups gave HTTP 429; name now rides in the board key, new stores GunshipTime_v2 / GunshipTimeD2_ / GunshipTimeW2_), test flights give no stats (Ranks bump, Leaderstats, PlayTime). All 4 places match (PlayTime 9caf289d, Ranks 8eeaec99, Leaderstats a9ced2d6), GameVersion 0.19.45, saved. Needs a publish.
 - 2026-11-28 Jacob's Claude: 0.19.44 DONE - new SFX in SoundsUI (Upgrade, RankUp, Gems, Radio, Unlock, WaveClear) wired into GunshipUI / RanksUI / SeasonUI / AircraftUI. All 4 places match (5123bbbbf82dfeaf), saved. Needs a publish. Lobby also has a Studio-only Workspace._SfxShowcase (self-deletes live).
 - 2026-11-28 Jacob's Claude: CLAIMED 0.19.44 - new SFX picked in the showcase (gun upgrade, rank up, gems, radio, aircraft unlock, wave cleared) + end-of-wave XP bar overlap.
