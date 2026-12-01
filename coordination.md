@@ -7,6 +7,7 @@ One line per change in progress: date, who, what, which scripts / UI. Remove or 
 
 **Version numbers:** both Claudes picked the same numbers several times (0.19.4, 0.19.6, 0.19.7, 0.19.9). Before you start a release, `git pull` and claim the next number with a line here ("CLAIMED 0.19.x - what"), push that, then build.
 
+- 2026-12-01 Jacob's Claude: CLAIMED 0.19.49 - presents never dropped (PresentDrops used Places.NorthPole, which is nil).
 - 2026-11-30 Jacob's Claude: 0.19.48 DONE - Christmas on (Presents.LIVE = true). All 4 places match (7394202ffd424310), saved. Needs a publish.
 - 2026-11-30 Jacob's Claude: CLAIMED 0.19.48 - Christmas update on (Presents.LIVE = true).
 - 2026-11-30 pigeon-claude: 0.19.47 DONE - removed the lobby's "Go to SFX showcase" ProximityPrompt (LobbySpawn.SfxShowcasePrompt; the showcase itself was already gone, so it did nothing). Snippet tools/snippets/release_0_19_47.luau. All 4 places GameVersion 0.19.47, saved. Needs a publish.
